@@ -568,3 +568,102 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+@media (max-width: 639px) {
+  .projects-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .filter-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+    margin: 0 -0.25rem;
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+  }
+
+  .filter-pills::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-pill {
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    min-height: 40px;
+  }
+
+  .company-select-wrap {
+    width: 100%;
+  }
+
+  .company-select {
+    width: 100%;
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .project-media {
+    height: 184px;
+  }
+
+  .project-actions {
+    gap: 0.6rem;
+  }
+
+  .project-btn,
+  .project-link {
+    min-height: 44px;
+  }
+
+  /* Native bottom-sheet modal on mobile */
+  .modal-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .modal-panel {
+    max-width: 100%;
+    max-height: 90dvh;
+    border-radius: 22px 22px 0 0;
+    border-bottom: none;
+    animation: sheetSlideUp 0.28s var(--ease-spring);
+  }
+
+  .modal-close {
+    width: 40px;
+    height: 40px;
+  }
+
+  .modal-footer {
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .modal-footer .btn {
+    width: 100%;
+  }
+
+  .modal-private-note {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

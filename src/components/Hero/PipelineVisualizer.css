@@ -525,13 +525,51 @@
 }
 
 @media (max-width: 480px) {
-  .console-body {
-    padding: 0.95rem;
-    min-height: 360px;
+  .console-header {
+    padding: 0.65rem 0.75rem;
+    justify-content: center;
+  }
+
+  .console-dots {
+    display: none;
+  }
+
+  .console-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .console-tab {
-    padding: 0.3rem 0.5rem;
-    font-size: 0.68rem;
+    padding: 0.44rem 0.35rem;
+    font-size: 0.67rem;
+    text-align: center;
+    min-height: 34px;
+    white-space: nowrap;
+  }
+
+  .console-body {
+    padding: 0.88rem;
+    min-height: 340px;
+  }
+
+  .benchmark-item {
+    padding: 0.75rem 0.82rem;
+  }
+
+  .benchmark-item__top {
+    flex-direction: column;
+    gap: 0.28rem;
+  }
+
+  .benchmark-diff-row {
+    font-size: 0.64rem;
+    gap: 0.45rem;
+  }
+
+  .json-code {
+    padding: 0.78rem;
+    font-size: 0.69rem;
+    -webkit-overflow-scrolling: touch;
   }
 }

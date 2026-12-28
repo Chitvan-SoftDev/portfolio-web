@@ -1,6 +1,6 @@
 .toast-banner {
   position: fixed;
-  bottom: 1.5rem;
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
   left: 50%;
   transform: translate(-50%, 16px);
   z-index: var(--z-toast);

@@ -358,3 +358,49 @@
     display: none;
   }
 }
+
+@media (max-width: 767px) {
+  .site-header {
+    height: calc(64px + env(safe-area-inset-top, 0px));
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .nav-actions {
+    gap: 0.42rem;
+  }
+
+  .cmd-trigger,
+  .theme-toggle-btn,
+  .nav-menu-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .mobile-drawer {
+    padding-top: calc(1.1rem + env(safe-area-inset-top, 0px));
+    padding-bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+    height: 100dvh;
+  }
+
+  .mobile-nav-link {
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-brand__sub {
+    display: none;
+  }
+
+  .nav-brand__name {
+    font-size: 0.82rem;
+  }
+
+  .nav-brand__badge {
+    width: 34px;
+    height: 34px;
+    font-size: 0.86rem;
+  }
+}

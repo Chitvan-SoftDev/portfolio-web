@@ -50,6 +50,13 @@ select {
   color: inherit;
 }
 
+button,
+a,
+[role='button'],
+[role='tab'] {
+  -webkit-tap-highlight-color: transparent;
+}
+
 button {
   cursor: pointer;
 }
@@ -415,7 +422,20 @@ ol {
   }
 }
 
-/* Divider line between major sections */
+/* Mobile-friendly rhythm & touch comfort */
+@media (max-width: 639px) {
+  .section {
+    padding: clamp(3.15rem, 9vw, 4.25rem) 0;
+  }
+
+  .section-header {
+    margin-bottom: 1.85rem;
+  }
+
+  .btn {
+    min-height: 44px;
+  }
+}
 .section-divider {
   height: 1px;
   width: 100%;
