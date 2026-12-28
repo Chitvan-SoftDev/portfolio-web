@@ -3,26 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { handleCardSpotlight } from '../../hooks/usePortfolioHooks';
 import './TechStack.css';
 
-const normalizeSkill = (name) => {
-  const cleaned = name.trim().toLowerCase();
-  if (cleaned === 'express.js') return 'express';
-  if (cleaned === 'html5') return 'html';
-  if (cleaned === 'css3') return 'css';
-  if (cleaned === 'rest apis' || cleaned === 'restful apis') return 'rest-api';
-  if (cleaned === 'php ci' || cleaned === 'php (codeigniter)') return 'php-codeigniter';
-  return cleaned;
-};
-
-function TechStack({ groups, experience, projects }) {
-  const countUsage = (skillName) => {
-    const target = normalizeSkill(skillName);
-    const matchText = (list) => list.some((item) => normalizeSkill(item) === target);
-
-    const roleHits = experience.filter((exp) => matchText(exp.skills)).length;
-    const projectHits = projects.filter((proj) => matchText(proj.tech)).length;
-    return { roleHits, projectHits };
-  };
-
+function TechStack({ groups }) {
   return (
     <section className="section stack-section" aria-labelledby="stack-heading">
       <div className="container">
@@ -51,22 +32,11 @@ function TechStack({ groups, experience, projects }) {
               </div>
 
               <div className="stack-items">
-                {group.items.map((item) => {
-                  const { projectHits } = countUsage(item);
-                  return (
-                    <span key={item} className="stack-pill">
-                      <span>{item}</span>
-                      {projectHits > 0 && (
-                        <span
-                          className="stack-pill__count"
-                          title={`Used across ${projectHits} showcased project${projectHits > 1 ? 's' : ''}`}
-                        >
-                          {projectHits}
-                        </span>
-                      )}
-                    </span>
-                  );
-                })}
+                {group.items.map((item) => (
+                  <span key={item} className="stack-pill">
+                    {item}
+                  </span>
+                ))}
               </div>
             </div>
           ))}

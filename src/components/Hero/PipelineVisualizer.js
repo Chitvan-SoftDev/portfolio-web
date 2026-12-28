@@ -178,6 +178,17 @@ function PipelineVisualizer({ profile, onCopy }) {
               <span className="pipeline-hint">Verified</span>
             </div>
 
+            <div className="benchmark-legend" aria-hidden="true">
+              <span className="benchmark-legend__item">
+                <span className="benchmark-legend__swatch benchmark-legend__swatch--base" />
+                Baseline
+              </span>
+              <span className="benchmark-legend__item">
+                <span className="benchmark-legend__swatch benchmark-legend__swatch--delta" />
+                Gain / Saved
+              </span>
+            </div>
+
             <div className="benchmark-list">
               {profile.benchmarks.map((item) => (
                 <div key={item.label} className="benchmark-item">
@@ -190,20 +201,57 @@ function PipelineVisualizer({ profile, onCopy }) {
                       {item.metric}
                     </span>
                   </div>
-                  <div className="benchmark-track" aria-hidden="true">
-                    {item.before > 0 && item.before < item.after && (
-                      <span
-                        className="benchmark-bar benchmark-bar--base"
-                        style={{ width: `${item.before}%` }}
-                      />
-                    )}
-                    <span
-                      className={`benchmark-bar benchmark-bar--${item.tone}`}
-                      style={{
-                        width: `${item.label.includes('Reduction') ? 30 : item.after}%`,
-                      }}
-                    />
-                  </div>
+
+                  {item.type === 'milestone' ? (
+                    <>
+                      <div className="benchmark-track" aria-hidden="true">
+                        <span
+                          className={`benchmark-seg benchmark-seg--${item.tone}`}
+                          style={{ left: 0, width: `${item.fillWidth}%` }}
+                        />
+                        <span className="benchmark-tick" style={{ left: '50%' }} />
+                      </div>
+                      <div className="benchmark-diff-row">
+                        <span className="benchmark-scale-group">
+                          {item.scaleTicks.map((tick) => (
+                            <span key={tick}>{tick}</span>
+                          ))}
+                        </span>
+                        <span className={`benchmark-delta benchmark-delta--${item.tone}`}>
+                          {item.deltaLabel}
+                        </span>
+                      </div>
+                    </>
+                  ) : (
+                    <>
+                      <div className="benchmark-track" aria-hidden="true">
+                        <span
+                          className="benchmark-seg benchmark-seg--base"
+                          style={{ left: 0, width: `${item.baseWidth}%` }}
+                        />
+                        <span
+                          className={`benchmark-seg benchmark-seg--${item.tone} ${
+                            item.type === 'reduction' ? 'benchmark-seg--saved' : ''
+                          }`}
+                          style={{ left: `${item.deltaStart}%`, width: `${item.deltaWidth}%` }}
+                        />
+                        <span
+                          className="benchmark-marker"
+                          style={{ left: `${item.markerPos}%` }}
+                        />
+                      </div>
+                      <div className="benchmark-diff-row">
+                        <span className="benchmark-endpoints">
+                          <span>{item.beforeLabel}</span>
+                          <span className="benchmark-sep">·</span>
+                          <span>{item.afterLabel}</span>
+                        </span>
+                        <span className={`benchmark-delta benchmark-delta--${item.tone}`}>
+                          {item.deltaLabel}
+                        </span>
+                      </div>
+                    </>
+                  )}
                 </div>
               ))}
             </div>

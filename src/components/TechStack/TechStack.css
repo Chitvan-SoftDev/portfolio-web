@@ -63,7 +63,6 @@
 .stack-pill {
   display: inline-flex;
   align-items: center;
-  gap: 0.42rem;
   padding: 0.36rem 0.72rem;
   border-radius: var(--radius-sm);
   background: var(--bg-stack-pill);
@@ -77,20 +76,6 @@
 .stack-pill:hover {
   border-color: var(--border-accent);
   transform: translateY(-1px);
-}
-
-.stack-pill__count {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 18px;
-  height: 18px;
-  padding: 0 4px;
-  border-radius: 99px;
-  background: var(--accent-cyan-soft);
-  color: var(--accent-cyan);
-  font-size: 0.65rem;
-  font-weight: 600;
 }
 
 @media (min-width: 768px) {

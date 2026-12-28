@@ -129,11 +129,7 @@ export default function App() {
           />
           <div className="section-divider" aria-hidden="true" />
           <Experience items={EXPERIENCE} />
-          <TechStack
-            groups={STACK_GROUPS}
-            experience={EXPERIENCE}
-            projects={PROJECTS}
-          />
+          <TechStack groups={STACK_GROUPS} />
           <div className="section-divider" aria-hidden="true" />
           <ContactFooter
             profile={PROFILE}
