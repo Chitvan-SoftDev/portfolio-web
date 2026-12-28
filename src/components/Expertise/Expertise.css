@@ -1,0 +1,122 @@
+.expertise-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.expertise-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.4rem, 3vw, 2rem);
+  min-width: 0;
+}
+
+.expertise-card:hover {
+  transform: translateY(-4px);
+}
+
+.expertise-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.35rem;
+}
+
+.expertise-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  border: 1px solid transparent;
+}
+
+.expertise-icon--cyan {
+  color: var(--accent-cyan);
+  background: var(--accent-cyan-soft);
+  border-color: var(--border-accent);
+}
+
+.expertise-icon--indigo {
+  color: var(--accent-indigo);
+  background: var(--accent-indigo-soft);
+  border-color: var(--border-indigo);
+}
+
+.expertise-icon--violet {
+  color: var(--accent-violet);
+  background: var(--accent-violet-soft);
+  border-color: rgba(124, 58, 237, 0.34);
+}
+
+.expertise-icon--emerald {
+  color: var(--accent-emerald);
+  background: var(--accent-emerald-soft);
+  border-color: rgba(52, 211, 153, 0.34);
+}
+
+.expertise-index {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.expertise-card__body {
+  flex: 1;
+}
+
+.expertise-card__title {
+  font-size: clamp(1.22rem, 2vw, 1.42rem);
+  font-weight: 700;
+  margin-bottom: 0.32rem;
+}
+
+.expertise-card__tagline {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
+}
+
+.expertise-card__desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.68;
+}
+
+.expertise-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.45rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.expertise-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.expertise-metric {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.expertise-metric--cyan { color: var(--accent-cyan); }
+.expertise-metric--indigo { color: var(--accent-indigo); }
+.expertise-metric--violet { color: var(--accent-violet); }
+.expertise-metric--emerald { color: var(--accent-emerald); }
+
+@media (min-width: 768px) {
+  .expertise-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.4rem;
+  }
+}

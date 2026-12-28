@@ -1,0 +1,232 @@
+.arch-shell {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.arch-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.7rem;
+}
+
+.arch-step {
+  display: flex;
+  align-items: center;
+  gap: 0.72rem;
+  padding: 0.9rem 0.95rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-panel);
+  text-align: left;
+  transition: all var(--dur-fast) var(--ease-out);
+  min-width: 0;
+}
+
+.arch-step:hover {
+  border-color: var(--border-default);
+  background: var(--bg-panel-hover);
+}
+
+.arch-step.is-active {
+  border-color: var(--border-accent);
+  background: linear-gradient(135deg, var(--accent-cyan-soft), var(--accent-indigo-soft));
+  box-shadow: 0 10px 28px -16px var(--accent-cyan-glow);
+}
+
+.arch-step__num {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.arch-step.is-active .arch-step__num {
+  color: var(--accent-cyan);
+}
+
+.arch-step__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  background: var(--bg-chip);
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.arch-step.is-active .arch-step__icon {
+  color: var(--accent-cyan);
+  background: var(--accent-cyan-soft);
+}
+
+.arch-step__meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.arch-step__title {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.arch-step__stack {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.arch-panel {
+  padding: clamp(1.4rem, 3.2vw, 2.25rem);
+  border-radius: var(--radius-xl);
+}
+
+.arch-panel__header {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.arch-panel__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--accent-cyan);
+  margin-bottom: 0.55rem;
+}
+
+.arch-panel__title {
+  font-size: clamp(1.38rem, 2.5vw, 1.85rem);
+  font-weight: 700;
+  margin-bottom: 0.68rem;
+}
+
+.arch-panel__summary {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.68;
+  max-width: 68ch;
+}
+
+.arch-panel__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.65rem;
+}
+
+.arch-panel__label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 0.85rem;
+}
+
+.arch-panel__label--spaced {
+  margin-top: 1.4rem;
+}
+
+.arch-deliverables {
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+}
+
+.arch-deliverables li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.arch-deliverables__icon {
+  color: var(--accent-emerald);
+  margin-top: 0.25rem;
+  font-size: 0.84rem;
+  flex-shrink: 0;
+}
+
+.arch-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.arch-linked-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.arch-project-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.62rem 0.82rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-align: left;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+
+.arch-project-btn:hover {
+  border-color: var(--border-accent);
+  background: var(--accent-cyan-soft);
+  transform: translateX(3px);
+}
+
+.arch-project-btn__co {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.arch-project-btn__icon {
+  font-size: 0.7rem;
+  color: var(--accent-cyan);
+}
+
+@media (min-width: 768px) {
+  .arch-steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .arch-step__num {
+    display: inline;
+  }
+
+  .arch-panel__grid {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+    gap: 2.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .arch-steps {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,249 @@
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core Surfaces */
+  --bg-void: #07080d;
+  --bg-elevated: #0c0f18;
+  --bg-surface: #111624;
+  --bg-surface-hover: #161c2e;
+  --bg-glass: rgba(12, 16, 28, 0.72);
+  --bg-glass-strong: rgba(10, 13, 23, 0.88);
+  --bg-panel: rgba(14, 19, 32, 0.86);
+  --bg-panel-hover: rgba(19, 25, 42, 0.94);
+  --bg-inset: rgba(6, 9, 17, 0.78);
+  --bg-subtle: rgba(255, 255, 255, 0.04);
+  --bg-subtle-hover: rgba(255, 255, 255, 0.08);
+  --bg-chip: rgba(148, 163, 184, 0.08);
+  --bg-chip-border: rgba(148, 163, 184, 0.14);
+  --bg-header: rgba(7, 8, 13, 0.48);
+  --bg-header-scrolled: rgba(7, 8, 13, 0.84);
+  --bg-drawer: rgba(9, 12, 22, 0.96);
+  --bg-modal: #0c101d;
+  --bg-palette: rgba(11, 15, 27, 0.98);
+  --bg-palette-footer: rgba(7, 10, 18, 0.8);
+  --bg-backdrop: rgba(2, 4, 10, 0.78);
+  --bg-footer: rgba(5, 7, 12, 0.85);
+  --bg-toast: rgba(12, 18, 32, 0.94);
+  --bg-console: rgba(9, 13, 24, 0.86);
+  --bg-console-head: rgba(15, 20, 36, 0.85);
+  --bg-console-tabs: rgba(7, 10, 18, 0.75);
+  --bg-code: rgba(5, 8, 15, 0.92);
+  --text-code: #cbd5e1;
+  --bg-node: rgba(18, 24, 42, 0.65);
+  --bg-node-hover: rgba(24, 32, 54, 0.82);
+  --bg-stats: rgba(12, 17, 29, 0.88);
+  --bg-badge-overlay: rgba(7, 10, 18, 0.72);
+  --bg-select: rgba(15, 20, 34, 0.82);
+  --bg-select-option: #0d1220;
+  --bg-rail-active: rgba(17, 22, 36, 0.85);
+  --bg-dot-idle: #334155;
+  --bg-pill-idle: rgba(15, 20, 34, 0.68);
+  --bg-stack-pill: rgba(8, 12, 22, 0.72);
+
+  /* Backdrop Effects */
+  --grid-line: rgba(148, 163, 184, 0.045);
+  --orb-opacity: 0.48;
+  --orb-cyan: rgba(34, 211, 238, 0.34);
+  --orb-indigo: rgba(99, 102, 241, 0.32);
+  --orb-bottom: rgba(167, 139, 250, 0.22);
+  --scrollbar-thumb: rgba(148, 163, 184, 0.22);
+  --scrollbar-thumb-hover: rgba(148, 163, 184, 0.4);
+
+  /* Borders */
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-default: rgba(148, 163, 184, 0.2);
+  --border-strong: rgba(148, 163, 184, 0.34);
+  --border-accent: rgba(34, 211, 238, 0.42);
+  --border-indigo: rgba(129, 140, 248, 0.42);
+  --border-badge-overlay: rgba(255, 255, 255, 0.12);
+
+  /* Typography Colors */
+  --text-primary: #f1f5f9;
+  --text-secondary: #a1aec2;
+  --text-muted: #708099;
+  --text-inverse: #060911;
+  --text-on-accent: #050811;
+  --text-indigo-chip: #a5b4fc;
+
+  /* Brand Accents */
+  --accent-cyan: #22d3ee;
+  --accent-cyan-soft: rgba(34, 211, 238, 0.12);
+  --accent-cyan-glow: rgba(34, 211, 238, 0.28);
+  --accent-indigo: #818cf8;
+  --accent-indigo-soft: rgba(129, 140, 248, 0.14);
+  --accent-violet: #a78bfa;
+  --accent-violet-soft: rgba(167, 139, 250, 0.14);
+  --accent-emerald: #34d399;
+  --accent-emerald-soft: rgba(52, 211, 153, 0.12);
+  --accent-amber: #fbbf24;
+
+  /* Gradients */
+  --grad-accent: linear-gradient(135deg, #22d3ee 0%, #818cf8 55%, #a78bfa 100%);
+  --grad-btn-primary: linear-gradient(135deg, #22d3ee 0%, #6366f1 100%);
+  --grad-surface: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
+  --grad-border: linear-gradient(135deg, rgba(34, 211, 238, 0.45), rgba(129, 140, 248, 0.22), rgba(255, 255, 255, 0.06));
+  --divider-mid: rgba(34, 211, 238, 0.22);
+
+  /* Project Media Surfaces */
+  --media-amber: radial-gradient(circle at 50% 60%, rgba(251, 191, 36, 0.24), rgba(20, 18, 16, 0.95) 75%);
+  --media-cobalt: radial-gradient(circle at 50% 60%, rgba(56, 189, 248, 0.24), rgba(11, 19, 36, 0.96) 75%);
+  --media-emerald: radial-gradient(circle at 50% 60%, rgba(52, 211, 153, 0.22), rgba(10, 22, 19, 0.96) 75%);
+  --media-crimson: radial-gradient(circle at 50% 55%, rgba(220, 38, 38, 0.2), rgba(16, 11, 16, 0.96) 76%);
+  --media-slate: radial-gradient(circle at 50% 55%, rgba(148, 163, 184, 0.2), rgba(12, 16, 28, 0.96) 76%);
+  --media-blue: radial-gradient(circle at 50% 55%, rgba(59, 130, 246, 0.22), rgba(10, 16, 32, 0.96) 76%);
+  --logo-invert-filter: brightness(0) invert(1);
+  --logo-invert-bg: rgba(10, 14, 24, 0.88);
+  --logo-dark-native-bg: rgba(10, 14, 24, 0.88);
+  --logo-light-plate-bg: rgba(248, 250, 252, 0.96);
+  --logo-plate-shadow: 0 14px 32px rgba(0, 0, 0, 0.36);
+  --logo-plate-border: transparent;
+
+  /* Typography Families */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout */
+  --container-max: 1200px;
+  --nav-height: 72px;
+  --section-pad-y: clamp(4.5rem, 9vw, 7.5rem);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.56);
+  --shadow-glow-cyan: 0 0 0 1px rgba(34, 211, 238, 0.25), 0 12px 40px -12px rgba(34, 211, 238, 0.35);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms;
+  --dur-base: 260ms;
+  --dur-slow: 420ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-nav: 100;
+  --z-drawer: 120;
+  --z-modal: 200;
+  --z-palette: 250;
+  --z-toast: 300;
+}
+
+/* Crisp Editorial Light Theme */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* Core Surfaces */
+  --bg-void: #f5f7fb;
+  --bg-elevated: #edf1f7;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f8fafc;
+  --bg-glass: rgba(255, 255, 255, 0.78);
+  --bg-glass-strong: rgba(255, 255, 255, 0.92);
+  --bg-panel: rgba(255, 255, 255, 0.94);
+  --bg-panel-hover: rgba(255, 255, 255, 1);
+  --bg-inset: #f1f5f9;
+  --bg-subtle: rgba(15, 23, 42, 0.04);
+  --bg-subtle-hover: rgba(15, 23, 42, 0.08);
+  --bg-chip: rgba(15, 23, 42, 0.05);
+  --bg-chip-border: rgba(15, 23, 42, 0.11);
+  --bg-header: rgba(245, 247, 251, 0.72);
+  --bg-header-scrolled: rgba(255, 255, 255, 0.88);
+  --bg-drawer: rgba(255, 255, 255, 0.98);
+  --bg-modal: #ffffff;
+  --bg-palette: rgba(255, 255, 255, 0.99);
+  --bg-palette-footer: #f8fafc;
+  --bg-backdrop: rgba(15, 23, 42, 0.45);
+  --bg-footer: #eef2f7;
+  --bg-toast: rgba(15, 23, 42, 0.94);
+  --bg-console: rgba(255, 255, 255, 0.95);
+  --bg-console-head: #f8fafc;
+  --bg-console-tabs: #edf2f7;
+  /* Keep raw JSON code block dark-on-light like Stripe / Vercel docs */
+  --bg-code: #0f172a;
+  --text-code: #e2e8f0;
+  --bg-node: #f8fafc;
+  --bg-node-hover: #f1f5f9;
+  --bg-stats: rgba(255, 255, 255, 0.94);
+  --bg-badge-overlay: rgba(255, 255, 255, 0.88);
+  --bg-select: #ffffff;
+  --bg-select-option: #ffffff;
+  --bg-rail-active: #ffffff;
+  --bg-dot-idle: #cbd5e1;
+  --bg-pill-idle: #ffffff;
+  --bg-stack-pill: #f8fafc;
+
+  /* Backdrop Effects */
+  --grid-line: rgba(15, 23, 42, 0.048);
+  --orb-opacity: 0.34;
+  --orb-cyan: rgba(6, 182, 212, 0.32);
+  --orb-indigo: rgba(99, 102, 241, 0.26);
+  --orb-bottom: rgba(139, 92, 246, 0.2);
+  --scrollbar-thumb: rgba(15, 23, 42, 0.18);
+  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.32);
+
+  /* Borders */
+  --border-subtle: rgba(15, 23, 42, 0.09);
+  --border-default: rgba(15, 23, 42, 0.16);
+  --border-strong: rgba(15, 23, 42, 0.26);
+  --border-accent: rgba(8, 145, 178, 0.45);
+  --border-indigo: rgba(79, 70, 229, 0.42);
+  --border-badge-overlay: rgba(15, 23, 42, 0.12);
+
+  /* Typography Colors */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+  --text-on-accent: #ffffff;
+  --text-indigo-chip: #4338ca;
+
+  /* Brand Accents (Deepened for AA+ light contrast) */
+  --accent-cyan: #0891b2;
+  --accent-cyan-soft: rgba(8, 145, 178, 0.1);
+  --accent-cyan-glow: rgba(8, 145, 178, 0.2);
+  --accent-indigo: #4f46e5;
+  --accent-indigo-soft: rgba(79, 70, 229, 0.1);
+  --accent-violet: #7c3aed;
+  --accent-violet-soft: rgba(124, 58, 237, 0.1);
+  --accent-emerald: #059669;
+  --accent-emerald-soft: rgba(5, 150, 105, 0.1);
+  --accent-amber: #d97706;
+
+  /* Gradients */
+  --grad-accent: linear-gradient(135deg, #0891b2 0%, #4f46e5 58%, #7c3aed 100%);
+  --grad-btn-primary: linear-gradient(135deg, #0891b2 0%, #4f46e5 100%);
+  --grad-surface: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.8) 100%);
+  --grad-border: linear-gradient(135deg, rgba(8, 145, 178, 0.35), rgba(79, 70, 229, 0.2), rgba(15, 23, 42, 0.08));
+  --divider-mid: rgba(8, 145, 178, 0.22);
+
+  /* Project Media Surfaces */
+  --media-amber: radial-gradient(circle at 50% 60%, rgba(245, 158, 11, 0.2), #fffbeb 78%);
+  --media-cobalt: radial-gradient(circle at 50% 60%, rgba(14, 165, 233, 0.18), #f0f9ff 78%);
+  --media-emerald: radial-gradient(circle at 50% 60%, rgba(16, 185, 129, 0.18), #ecfdf5 78%);
+  --media-crimson: radial-gradient(circle at 50% 55%, rgba(220, 38, 38, 0.14), #fef2f2 78%);
+  --media-slate: radial-gradient(circle at 50% 55%, rgba(100, 116, 139, 0.16), #f1f5f9 78%);
+  --media-blue: radial-gradient(circle at 50% 55%, rgba(59, 130, 246, 0.16), #eff6ff 78%);
+  /* Flip dark logos cleanly for light mode; keep Trackzio white logo inside crisp dark pill */
+  --logo-invert-filter: none;
+  --logo-invert-bg: #ffffff;
+  --logo-dark-native-bg: #0f172a;
+  --logo-light-plate-bg: #ffffff;
+  --logo-plate-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  --logo-plate-border: rgba(15, 23, 42, 0.09);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 32px -6px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 24px 60px -12px rgba(15, 23, 42, 0.18);
+  --shadow-glow-cyan: 0 0 0 1px rgba(8, 145, 178, 0.2), 0 12px 30px -12px rgba(8, 145, 178, 0.22);
+}
