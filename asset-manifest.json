@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio-web/static/css/main.24badb4e.css",
-    "main.js": "/portfolio-web/static/js/main.f1b26838.js",
+    "main.css": "/portfolio-web/static/css/main.f753cdf6.css",
+    "main.js": "/portfolio-web/static/js/main.3d060a59.js",
     "static/js/453.f0aec7d6.chunk.js": "/portfolio-web/static/js/453.f0aec7d6.chunk.js",
     "static/media/insecto-logo.png": "/portfolio-web/static/media/insecto-logo.7e9e87e18b967407f3bd.png",
     "static/media/rockzy-logo.png": "/portfolio-web/static/media/rockzy-logo.a094f30dde2ceea2f42a.png",
@@ -14,12 +14,12 @@
     "static/media/tica.png": "/portfolio-web/static/media/tica.2c44e7f2779c739e66e2.png",
     "static/media/intel.png": "/portfolio-web/static/media/intel.c1dd0b8098e1ebd021bb.png",
     "index.html": "/portfolio-web/index.html",
-    "main.24badb4e.css.map": "/portfolio-web/static/css/main.24badb4e.css.map",
-    "main.f1b26838.js.map": "/portfolio-web/static/js/main.f1b26838.js.map",
+    "main.f753cdf6.css.map": "/portfolio-web/static/css/main.f753cdf6.css.map",
+    "main.3d060a59.js.map": "/portfolio-web/static/js/main.3d060a59.js.map",
     "453.f0aec7d6.chunk.js.map": "/portfolio-web/static/js/453.f0aec7d6.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.24badb4e.css",
-    "static/js/main.f1b26838.js"
+    "static/css/main.f753cdf6.css",
+    "static/js/main.3d060a59.js"
   ]
 }
